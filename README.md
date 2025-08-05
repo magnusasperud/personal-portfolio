@@ -32,11 +32,8 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 - **Modern Design**: Clean, professional layout with smooth animations
 - **Responsive**: Fully responsive design that works on all devices
-- **Resume Section**: Professional CV/resume display
-- **About Page**: Personal and professional background
+- **Home Page**: Hero, about, skills, resume, and contact sections
 - **Projects Showcase**: Interactive project gallery with data visualizations
-- **Blog**: Technical blog posts and articles
-- **Contact**: Contact form and social media links
 
 ## Tech Stack
 
@@ -53,17 +50,17 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 ```
 src/
 ├── app/                    # App Router pages
-│   ├── about/             # About page
-│   ├── blog/              # Blog section
-│   ├── projects/          # Projects showcase
-│   ├── resume/            # Resume/CV page
-│   └── contact/           # Contact page
+│   ├── globals.css         # Global styles
+│   ├── layout.tsx          # Root layout
+│   ├── page.tsx            # Home page
+│   └── projects/           # Projects showcase
 ├── components/            # Reusable UI components
-│   ├── ui/               # Base UI components
 │   ├── layout/           # Layout components
-│   └── sections/         # Page sections
-├── lib/                  # Utility functions and data
-└── public/               # Static assets
+│   ├── sections/         # Page sections
+│   └── ui/               # Base UI components
+├── contexts/             # React contexts
+└── lib/                  # Utility functions and data
+public/                   # Static assets
 ```
 
 ## Customization
